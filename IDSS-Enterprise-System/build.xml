@@ -1,0 +1,22 @@
+<project name="IDSS-Enterprise-System" default="build" basedir=".">
+    <property name="src.dir" value="src"/>
+    <property name="build.dir" value="bin"/>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+    </target>
+
+    <target name="init" depends="clean">
+        <mkdir dir="${build.dir}"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src.dir}" destdir="${build.dir}" includeantruntime="false"/>
+    </target>
+
+    <target name="run" depends="compile">
+        <java classname="lk.nibm.idss.core.MainApplication" classpath="${build.dir}" fork="true"/>
+    </target>
+
+    <target name="build" depends="compile"/>
+</project>

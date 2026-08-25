@@ -1,0 +1,12 @@
+/bin/
+/build/
+/dist/
+*.class
+*.log
+.settings/
+.project
+.classpath
+.vscode/
+.idea/
+*.iml
+*.swp
